@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Notification Tracker - KodNest Premium</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="main-nav">
+        <div class="main-nav__container">
+            <div class="main-nav__brand">
+                <a href="#/" class="main-nav__logo">Job Notification Tracker</a>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <ul class="main-nav__menu" id="navMenu" aria-expanded="false">
+                <li class="main-nav__item">
+                    <a href="#/dashboard" class="main-nav__link" data-route="/dashboard">Dashboard</a>
+                </li>
+                <li class="main-nav__item">
+                    <a href="#/saved" class="main-nav__link" data-route="/saved">Saved</a>
+                </li>
+                <li class="main-nav__item">
+                    <a href="#/digest" class="main-nav__link" data-route="/digest">Digest</a>
+                </li>
+                <li class="main-nav__item">
+                    <a href="#/settings" class="main-nav__link" data-route="/settings">Settings</a>
+                </li>
+                <li class="main-nav__item">
+                    <a href="#/jt/07-test" class="main-nav__link" data-route="/jt/07-test">Test</a>
+                </li>
+                <li class="main-nav__item">
+                    <a href="#/jt/proof" class="main-nav__link" data-route="/jt/proof">Proof</a>
+                </li>
+            </ul>
+            
+            <!-- Hamburger Menu Button (Mobile) -->
+            <button class="main-nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="main-nav__toggle-icon"></span>
+                <span class="main-nav__toggle-icon"></span>
+                <span class="main-nav__toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="app-content" id="appContent">
+        <!-- Content will be dynamically loaded here -->
+    </main>
+
+    <!-- Scripts - use relative paths so routing works from any base URL -->
+    <script src="data/jobs.js"></script>
+    <script src="js/preferencesManager.js"></script>
+    <script src="js/matchScorer.js"></script>
+    <script src="js/statusManager.js"></script>
+    <script src="js/testChecklistManager.js"></script>
+    <script src="js/jobManager.js"></script>
+    <script src="js/jobRenderer.js"></script>
+    <script src="js/digestManager.js"></script>
+    <script src="js/digestRenderer.js"></script>
+    <script src="js/proofManager.js"></script>
+    <script src="js/router.js"></script>
+</body>
+</html>

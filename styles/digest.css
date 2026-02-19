@@ -1,0 +1,262 @@
+/**
+ * KodNest Premium Build System - Digest Styles
+ * 
+ * Email-style digest layout.
+ */
+
+.digest-container {
+  max-width: 800px;
+  margin: var(--spacing-md) auto;
+}
+
+.digest-card {
+  background-color: white;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-lg);
+  box-shadow: 0 1px 3px rgba(17, 17, 17, 0.05);
+}
+
+.digest-header {
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.digest-title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-medium);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.digest-date {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: rgba(17, 17, 17, 0.7);
+  margin: 0;
+}
+
+.digest-jobs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.digest-job {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  background-color: var(--color-background);
+  transition: border-color var(--transition-speed) var(--transition-easing);
+}
+
+.digest-job:hover {
+  border-color: rgba(17, 17, 17, 0.2);
+}
+
+.digest-job__number {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-accent);
+  color: white;
+  border-radius: 50%;
+  font-family: var(--font-serif);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-bold);
+}
+
+.digest-job__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.digest-job__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+.digest-job__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-small);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0;
+  line-height: 1.3;
+}
+
+.digest-job__company {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+.digest-job__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  font-size: 0.875rem;
+  color: rgba(17, 17, 17, 0.7);
+}
+
+.digest-job__actions {
+  margin-top: var(--spacing-xs);
+}
+
+.digest-footer {
+  padding-top: var(--spacing-md);
+  border-top: var(--border-width) solid var(--border-color);
+  text-align: center;
+}
+
+.digest-footer-text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: rgba(17, 17, 17, 0.7);
+  margin-bottom: var(--spacing-xs);
+}
+
+.digest-demo-note {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: rgba(17, 17, 17, 0.5);
+  font-style: italic;
+  margin: 0;
+}
+
+/* Status Updates Section */
+.status-updates-section {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background-color: white;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.status-updates-title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-small);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+.status-updates-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.status-update-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm);
+  border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.status-update-item:last-child {
+  border-bottom: none;
+}
+
+.status-update-job {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  flex: 1;
+}
+
+.status-update-title {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.status-update-company {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: rgba(17, 17, 17, 0.7);
+}
+
+.status-update-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.status-update-date {
+  font-size: 0.75rem;
+  color: rgba(17, 17, 17, 0.5);
+}
+
+.digest-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: var(--spacing-lg);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.digest-actions .btn {
+  min-width: 180px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .digest-card {
+    padding: var(--spacing-md);
+  }
+  
+  .digest-job {
+    flex-direction: column;
+  }
+  
+  .digest-job__number {
+    align-self: flex-start;
+  }
+  
+  .digest-job__header {
+    flex-direction: column;
+  }
+  
+  .digest-actions {
+    flex-direction: column;
+  }
+  
+  .digest-actions .btn {
+    width: 100%;
+  }
+  
+  .status-update-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+  }
+  
+  .status-update-meta {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

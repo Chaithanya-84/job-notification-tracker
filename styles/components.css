@@ -1,0 +1,270 @@
+/**
+ * KodNest Premium Build System - Component Styles
+ * 
+ * Reusable components following the design system rules.
+ */
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--button-padding-y) var(--button-padding-x);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
+  border: var(--border-width) solid transparent;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: all var(--transition-speed) var(--transition-easing);
+  text-decoration: none;
+  user-select: none;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.btn--primary {
+  background-color: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+}
+
+.btn--primary:hover {
+  background-color: #700000;
+  border-color: #700000;
+}
+
+.btn--primary:active {
+  background-color: #5a0000;
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.btn--secondary:hover {
+  background-color: rgba(139, 0, 0, 0.05);
+}
+
+.btn--secondary:active {
+  background-color: rgba(139, 0, 0, 0.1);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: var(--input-padding-y) var(--input-padding-x);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  color: var(--color-text-primary);
+  background-color: white;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  transition: border-color var(--transition-speed) var(--transition-easing);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.input::placeholder {
+  color: rgba(17, 17, 17, 0.4);
+}
+
+textarea.input {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Cards */
+.card {
+  background-color: white;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--card-padding);
+  transition: border-color var(--transition-speed) var(--transition-easing);
+}
+
+.card:hover {
+  border-color: rgba(17, 17, 17, 0.2);
+}
+
+.card__header {
+  margin-bottom: var(--spacing-sm);
+}
+
+.card__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-small);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-xs);
+}
+
+.card__body {
+  color: rgba(17, 17, 17, 0.8);
+}
+
+/* Status Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--badge-padding-y) var(--badge-padding-x);
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--border-radius);
+  border: var(--border-width) solid transparent;
+}
+
+.badge--not-started {
+  background-color: rgba(17, 17, 17, 0.05);
+  color: rgba(17, 17, 17, 0.6);
+  border-color: rgba(17, 17, 17, 0.1);
+}
+
+.badge--in-progress {
+  background-color: rgba(184, 134, 11, 0.1);
+  color: var(--color-warning);
+  border-color: rgba(184, 134, 11, 0.2);
+}
+
+.badge--shipped {
+  background-color: rgba(74, 103, 65, 0.1);
+  color: var(--color-success);
+  border-color: rgba(74, 103, 65, 0.2);
+}
+
+/* Copyable Prompt Box */
+.prompt-box {
+  background-color: rgba(17, 17, 17, 0.03);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-sm);
+  font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-text-primary);
+  position: relative;
+}
+
+.prompt-box__actions {
+  display: flex;
+  gap: var(--spacing-xs);
+  margin-top: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+/* Step Explanation */
+.step-explanation {
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  color: rgba(17, 17, 17, 0.7);
+  margin-bottom: var(--spacing-md);
+}
+
+/* Error State */
+.error-state {
+  padding: var(--spacing-md);
+  border: var(--border-width) solid rgba(139, 0, 0, 0.2);
+  border-radius: var(--border-radius);
+  background-color: rgba(139, 0, 0, 0.05);
+}
+
+.error-state__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-small);
+  color: var(--color-accent);
+  margin-bottom: var(--spacing-xs);
+}
+
+.error-state__message {
+  color: rgba(17, 17, 17, 0.8);
+  margin-bottom: var(--spacing-sm);
+}
+
+.error-state__fix {
+  color: rgba(17, 17, 17, 0.7);
+  font-size: 0.9375rem;
+}
+
+/* Empty State */
+.empty-state {
+  padding: var(--spacing-lg);
+  text-align: center;
+}
+
+.empty-state__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-medium);
+  margin-bottom: var(--spacing-sm);
+}
+
+.empty-state__message {
+  color: rgba(17, 17, 17, 0.7);
+  margin-bottom: var(--spacing-md);
+  max-width: var(--text-max-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.empty-state__action {
+  margin-top: var(--spacing-md);
+}
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  bottom: var(--spacing-lg);
+  right: var(--spacing-lg);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background-color: var(--color-text-primary);
+  color: white;
+  border-radius: var(--border-radius);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity var(--transition-speed) var(--transition-easing),
+              transform var(--transition-speed) var(--transition-easing);
+  pointer-events: none;
+}
+
+.toast--show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+@media (max-width: 768px) {
+  .toast {
+    bottom: var(--spacing-md);
+    right: var(--spacing-md);
+    left: var(--spacing-md);
+  }
+}
+
+/* Progress Indicator */
+.progress-indicator {
+  font-size: var(--font-size-body);
+  color: rgba(17, 17, 17, 0.6);
+}
+
+.progress-indicator__current {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+}

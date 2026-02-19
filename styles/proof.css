@@ -1,0 +1,161 @@
+/**
+ * KodNest Premium Build System - Proof Page Styles
+ */
+
+/* Status Badge */
+.proof-status-badge {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--border-radius);
+  margin-top: var(--spacing-sm);
+}
+
+.proof-status-badge--not-started {
+  background-color: rgba(17, 17, 17, 0.05);
+  color: rgba(17, 17, 17, 0.6);
+  border: var(--border-width) solid rgba(17, 17, 17, 0.1);
+}
+
+.proof-status-badge--in-progress {
+  background-color: rgba(184, 134, 11, 0.1);
+  color: var(--color-warning);
+  border: var(--border-width) solid rgba(184, 134, 11, 0.2);
+}
+
+.proof-status-badge--shipped {
+  background-color: rgba(74, 103, 65, 0.1);
+  color: var(--color-success);
+  border: var(--border-width) solid rgba(74, 103, 65, 0.2);
+}
+
+/* Proof Sections */
+.proof-section {
+  background-color: white;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.proof-section__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-small);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+/* Step Summary */
+.proof-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.proof-step {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xs) 0;
+  border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.proof-step:last-child {
+  border-bottom: none;
+}
+
+.proof-step__status {
+  font-size: 1rem;
+  color: var(--color-text-primary);
+  min-width: 1.5rem;
+}
+
+.proof-step__label {
+  flex: 1;
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: var(--color-text-primary);
+}
+
+.proof-step__badge {
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-medium);
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--border-radius);
+}
+
+.proof-step__badge--completed {
+  background-color: rgba(74, 103, 65, 0.1);
+  color: var(--color-success);
+}
+
+.proof-step__badge--pending {
+  background-color: rgba(17, 17, 17, 0.05);
+  color: rgba(17, 17, 17, 0.5);
+}
+
+/* Artifact Inputs */
+.proof-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.proof-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.proof-input__label {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+.proof-input {
+  padding: var(--spacing-sm);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  transition: border-color var(--transition-speed) var(--transition-easing);
+}
+
+.proof-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.proof-input--error {
+  border-color: #dc2626;
+}
+
+.proof-input__error {
+  font-size: 0.75rem;
+  color: #dc2626;
+}
+
+/* Proof Actions */
+.proof-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+/* Missing List */
+.proof-missing-list {
+  text-align: left;
+  margin: var(--spacing-md) auto;
+  max-width: 400px;
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: rgba(17, 17, 17, 0.8);
+}
+
+.proof-missing-list li {
+  margin-bottom: var(--spacing-xs);
+}

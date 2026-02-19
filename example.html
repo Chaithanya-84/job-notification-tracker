@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KodNest Premium Build System - Example</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <header class="top-bar">
+        <div class="top-bar__left">Project Name</div>
+        <div class="top-bar__center">
+            <span class="progress-indicator">
+                Step <span class="progress-indicator__current">1</span> / 5
+            </span>
+        </div>
+        <div class="top-bar__right">
+            <span class="badge badge--in-progress">In Progress</span>
+        </div>
+    </header>
+
+    <!-- Context Header -->
+    <section class="context-header">
+        <h1>Build Your Product</h1>
+        <p class="context-header__subtext">Create the foundation for your application with clear, intentional steps.</p>
+    </section>
+
+    <!-- Workspace -->
+    <main class="workspace">
+        <!-- Primary Workspace (70%) -->
+        <div class="workspace__primary">
+            <div class="card">
+                <div class="card__header">
+                    <h3 class="card__title">Primary Workspace</h3>
+                </div>
+                <div class="card__body">
+                    <p>This is where the main product interaction happens. Clean cards, predictable components, no crowding.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__header">
+                    <h3 class="card__title">Example Form</h3>
+                </div>
+                <div class="card__body">
+                    <form>
+                        <div style="margin-bottom: var(--spacing-sm);">
+                            <label for="example-input" style="display: block; margin-bottom: var(--spacing-xs); font-weight: var(--font-weight-medium);">Input Label</label>
+                            <input type="text" id="example-input" class="input" placeholder="Enter text here">
+                        </div>
+                        <div style="margin-bottom: var(--spacing-sm);">
+                            <label for="example-textarea" style="display: block; margin-bottom: var(--spacing-xs); font-weight: var(--font-weight-medium);">Textarea Label</label>
+                            <textarea id="example-textarea" class="input" placeholder="Enter longer text here"></textarea>
+                        </div>
+                        <div style="display: flex; gap: var(--spacing-sm);">
+                            <button type="submit" class="btn btn--primary">Primary Button</button>
+                            <button type="button" class="btn btn--secondary">Secondary Button</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secondary Panel (30%) -->
+        <aside class="workspace__secondary">
+            <div class="card">
+                <div class="card__header">
+                    <h3 class="card__title">Step Explanation</h3>
+                </div>
+                <div class="card__body">
+                    <p class="step-explanation">This is a short explanation of the current step. It provides context without overwhelming the user.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__header">
+                    <h3 class="card__title">Copyable Prompt</h3>
+                </div>
+                <div class="card__body">
+                    <div class="prompt-box">
+                        <code>npm install --save-dev @kodnest/premium-build</code>
+                    </div>
+                    <div class="prompt-box__actions">
+                        <button class="btn btn--primary" style="font-size: 0.875rem; padding: 0.5rem 1rem;">Copy</button>
+                        <button class="btn btn--secondary" style="font-size: 0.875rem; padding: 0.5rem 1rem;">Build in Lovable</button>
+                        <button class="btn btn--secondary" style="font-size: 0.875rem; padding: 0.5rem 1rem;">It Worked</button>
+                        <button class="btn btn--secondary" style="font-size: 0.875rem; padding: 0.5rem 1rem;">Error</button>
+                        <button class="btn btn--secondary" style="font-size: 0.875rem; padding: 0.5rem 1rem;">Add Screenshot</button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Proof Footer -->
+    <footer class="proof-footer">
+        <div class="proof-footer__checklist">
+            <div class="proof-footer__item">
+                <input type="checkbox" id="proof-ui" class="proof-footer__checkbox">
+                <label for="proof-ui" class="proof-footer__label">UI Built</label>
+            </div>
+            <div class="proof-footer__item">
+                <input type="checkbox" id="proof-logic" class="proof-footer__checkbox">
+                <label for="proof-logic" class="proof-footer__label">Logic Working</label>
+            </div>
+            <div class="proof-footer__item">
+                <input type="checkbox" id="proof-test" class="proof-footer__checkbox">
+                <label for="proof-test" class="proof-footer__label">Test Passed</label>
+            </div>
+            <div class="proof-footer__item">
+                <input type="checkbox" id="proof-deployed" class="proof-footer__checkbox">
+                <label for="proof-deployed" class="proof-footer__label">Deployed</label>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Add padding to body to account for fixed footer -->
+    <style>
+        body {
+            padding-bottom: 120px;
+        }
+    </style>
+</body>
+</html>

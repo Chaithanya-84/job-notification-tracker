@@ -1,0 +1,55 @@
+/**
+ * KodNest Premium Build System - Page Styles
+ * 
+ * Styles for route placeholder pages.
+ */
+
+/* App Content Container */
+.app-content {
+  min-height: calc(100vh - 200px);
+  padding: var(--spacing-xl) var(--spacing-md);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Page Container */
+.page {
+  animation: fadeIn var(--transition-speed-slow) var(--transition-easing);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Page Header */
+.page__header {
+  margin-bottom: var(--spacing-lg);
+}
+
+.page__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-large);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.page__subtext {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-large);
+  line-height: var(--line-height-body);
+  color: rgba(17, 17, 17, 0.7);
+  max-width: var(--text-max-width);
+  margin-bottom: 0;
+}
+
+/* Empty State within Page */
+.page .empty-state {
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-xl) var(--spacing-md);
+}

@@ -1,0 +1,255 @@
+/**
+ * KodNest Premium Build System - Test Checklist Styles
+ * 
+ * Styles for test checklist UI.
+ */
+
+/* Test Summary */
+.test-summary {
+  background-color: white;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.test-summary__stats {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.test-summary__label {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+.test-summary__count {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-small);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+}
+
+.test-summary__count--all-passed {
+  color: var(--color-success);
+}
+
+.test-summary__warning {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm);
+  background-color: rgba(184, 134, 11, 0.1);
+  border: var(--border-width) solid rgba(184, 134, 11, 0.2);
+  border-radius: var(--border-radius);
+  margin-top: var(--spacing-sm);
+}
+
+.test-summary__warning-icon {
+  font-size: 1.25rem;
+  color: var(--color-warning);
+}
+
+.test-summary__warning-text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: var(--color-warning);
+  font-weight: var(--font-weight-medium);
+}
+
+.test-summary__success {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm);
+  background-color: rgba(74, 103, 65, 0.1);
+  border: var(--border-width) solid rgba(74, 103, 65, 0.2);
+  border-radius: var(--border-radius);
+  margin-top: var(--spacing-sm);
+}
+
+.test-summary__success-icon {
+  font-size: 1.25rem;
+  color: var(--color-success);
+}
+
+.test-summary__success-text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: var(--color-success);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Test Checklist */
+.test-checklist {
+  background-color: white;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.test-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  border-bottom: var(--border-width) solid var(--border-color);
+  transition: background-color var(--transition-speed) var(--transition-easing);
+}
+
+.test-item:last-child {
+  border-bottom: none;
+}
+
+.test-item:hover {
+  background-color: rgba(17, 17, 17, 0.02);
+}
+
+.test-item__label {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  flex: 1;
+  cursor: pointer;
+  user-select: none;
+}
+
+.test-item__checkbox {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.125rem;
+  cursor: pointer;
+  accent-color: var(--color-accent);
+}
+
+.test-item__text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+}
+
+.test-item__label:has(input:checked) .test-item__text {
+  color: var(--color-success);
+  font-weight: var(--font-weight-medium);
+}
+
+.test-item__tooltip {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: help;
+  position: relative;
+}
+
+.test-item__tooltip-icon {
+  font-size: 0.875rem;
+  color: rgba(17, 17, 17, 0.5);
+  font-style: normal;
+}
+
+.test-item__tooltip:hover .test-item__tooltip-icon {
+  color: var(--color-accent);
+}
+
+.test-item__tooltip:hover::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  background-color: var(--color-text-primary);
+  color: white;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--border-radius);
+  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  white-space: nowrap;
+  z-index: 100;
+  margin-bottom: var(--spacing-xs);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Test Actions */
+.test-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.btn--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Ship Content */
+.ship-content {
+  background-color: white;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-xl);
+  text-align: center;
+}
+
+.ship-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.ship-success__icon {
+  width: 4rem;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(74, 103, 65, 0.1);
+  border: 3px solid var(--color-success);
+  border-radius: 50%;
+  font-size: 2.5rem;
+  color: var(--color-success);
+  font-weight: var(--font-weight-bold);
+}
+
+.ship-success__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-medium);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.ship-success__message {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-large);
+  color: rgba(17, 17, 17, 0.7);
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .test-actions {
+    flex-direction: column;
+  }
+  
+  .test-actions .btn {
+    width: 100%;
+  }
+  
+  .test-item__tooltip:hover::after {
+    white-space: normal;
+    max-width: 200px;
+    right: auto;
+    left: 0;
+  }
+}

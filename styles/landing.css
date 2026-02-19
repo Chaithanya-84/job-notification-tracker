@@ -1,0 +1,44 @@
+/**
+ * KodNest Premium Build System - Landing Page Styles
+ * 
+ * Styles for the landing page with headline and CTA.
+ */
+
+.landing-page {
+  min-height: calc(100vh - 200px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.landing-page__content {
+  max-width: var(--text-max-width);
+  text-align: center;
+}
+
+.landing-page__headline {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-large);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+  line-height: var(--line-height-heading);
+}
+
+.landing-page__subtext {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-large);
+  line-height: var(--line-height-body);
+  color: rgba(17, 17, 17, 0.7);
+  margin-bottom: var(--spacing-lg);
+}
+
+.landing-page__cta {
+  margin-top: var(--spacing-lg);
+}
+
+.landing-page__button {
+  font-size: var(--font-size-body-large);
+  padding: var(--spacing-sm) var(--spacing-lg);
+}

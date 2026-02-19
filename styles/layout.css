@@ -1,0 +1,127 @@
+/**
+ * KodNest Premium Build System - Layout Styles
+ * 
+ * Global layout structure: Top Bar → Context Header → Workspace → Proof Footer
+ */
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-bottom: var(--border-width) solid var(--border-color);
+  background-color: var(--color-background);
+}
+
+.top-bar__left {
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-body-large);
+}
+
+.top-bar__center {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: var(--font-size-body);
+  color: rgba(17, 17, 17, 0.6);
+}
+
+.top-bar__right {
+  display: flex;
+  align-items: center;
+}
+
+/* Context Header */
+.context-header {
+  padding: var(--spacing-lg) var(--spacing-md);
+  max-width: 100%;
+}
+
+.context-header h1 {
+  margin-bottom: var(--spacing-md); /* Generous spacing: 24px */
+}
+
+.context-header__subtext {
+  font-size: var(--font-size-body-large);
+  color: rgba(17, 17, 17, 0.7);
+  max-width: var(--text-max-width);
+}
+
+/* Workspace Container */
+.workspace {
+  display: flex;
+  gap: var(--layout-gap);
+  padding: var(--spacing-md);
+  min-height: calc(100vh - 400px); /* Adjust based on header/footer */
+}
+
+/* Primary Workspace (70%) */
+.workspace__primary {
+  width: var(--workspace-primary-width);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Secondary Panel (30%) */
+.workspace__secondary {
+  width: var(--workspace-secondary-width);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Proof Footer */
+.proof-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--spacing-md);
+  border-top: var(--border-width) solid var(--border-color);
+  background-color: var(--color-background);
+  z-index: 100;
+}
+
+.proof-footer__checklist {
+  display: flex;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.proof-footer__item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.proof-footer__checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.proof-footer__label {
+  font-size: var(--font-size-body);
+  user-select: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .workspace {
+    flex-direction: column;
+  }
+  
+  .workspace__primary,
+  .workspace__secondary {
+    width: 100%;
+  }
+  
+  .proof-footer__checklist {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+}
